@@ -1,6 +1,6 @@
 # Mohamed Mahmoud ElBakry
 
-Software engineering graduate (Cairo University, 2025), working as a freelance
+Software engineering  working 
 DevOps and cloud engineer for about a year. I build the parts around an
 application: containers, pipelines, infrastructure as code, and the monitoring
 that tells you whether any of it is actually working.
