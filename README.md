@@ -2,10 +2,9 @@
 
 [CV (PDF)](Mohamed-Mahmoud-ElBakry-CV.pdf)
 
-Software engineering  working 
-DevOps and cloud engineer for about a year. I build the parts around an
-application: containers, pipelines, infrastructure as code, and the monitoring
-that tells you whether any of it is actually working.
+Software engineer working on DevOps and cloud for about a year. I build the
+parts around an application: containers, pipelines, infrastructure as code, and
+the monitoring that tells you whether any of it is actually working.
 
 Based in Egypt. [LinkedIn](https://www.linkedin.com/in/mohamed-mahmoud-elbakry-07566a21b/)
 
