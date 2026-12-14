@@ -1,5 +1,7 @@
 # Mohamed Mahmoud ElBakry
 
+[CV (PDF)](Mohamed-Mahmoud-ElBakry-CV.pdf)
+
 Software engineering  working 
 DevOps and cloud engineer for about a year. I build the parts around an
 application: containers, pipelines, infrastructure as code, and the monitoring
